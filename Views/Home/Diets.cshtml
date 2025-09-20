@@ -1,0 +1,40 @@
+﻿@{
+    ViewData["Title"] = "Diets";
+}
+
+<body>
+    <section id="DRY">
+        <div class="container">
+            <h1 style="text-align: center; margin-top: 3pc; color: #a65271; ">Diet Foods</h1>
+            <div class="row">
+                <div class="card">
+                    <div class="card-header">
+                        <a asp-area="" asp-controller="Home" asp-action="Recipe">
+                            <img src="~/media/Diet-card.jpg" />
+                        </a>
+                    </div>
+                    <div class="card-body" style="display: flex; padding: 3px; flex-direction: column; justify-content: space-around;"> 
+                        <h4 style="margin-bottom: 0;">Recipe</h4>
+                    </div>
+                </div>
+                <div class="card" style="height: 35vh; font-size: larger; line-height: 3; ">
+                    <div class="card-header">
+                        <img src="/media/Yoga-card.jpg" />
+                    </div> 
+                    <div class="card-content" style=" font-size: larger;">
+                        Yoga
+                        <button type="button" class="btn btn-lg btn-secondary dropdown-toggle dropdown-toggle-split" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                        </button>
+                        <div class="dropdown-menu" style="background-color: #d3cfd5;">
+                            <a class="dropdown-item" asp-controller="Link" asp-action="Stretch">Cat Cow Stretch</a>
+                            <a class="dropdown-item" asp-controller="Link" asp-action="CPose">Child's 'Pose</a>
+                            <a class="dropdown-item" asp-controller="Link" asp-action="Yoga1">Legs Up On The Wall</a>
+                            <a class="dropdown-item" asp-controller="Link" asp-action="Supwine">Supine Twist</a>
+                        </div>
+                    </div>
+                    
+                </div>
+            </div>
+         </div>
+    </section>
+</body>

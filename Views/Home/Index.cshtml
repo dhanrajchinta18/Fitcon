@@ -1,0 +1,141 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+    Layout = "/Views/Shared/_Layout.cshtml";
+}
+
+<head>
+</head>
+<body>
+    <section id="welcome">
+        <div class="container wow fadeInLeft">
+            <div class="welcome text-center">
+                <h1>Fitcon</h1>
+                <p>if you happen to be who is interested in workout then here you can access various fitness and workouts .we give access to catalogue of various workouts to our users for free</p>
+            </div>
+        </div>
+    </section>
+    <!-----about section----->
+    <section id="about">
+        <div class="container ">
+            <div class="row">
+                <div class="col-md-6 text-center wow slideInLeft">
+                    <img src="~/media/run.jpg" class="img-fluid" />
+                </div>
+                <div class="col-md-6 text-justify wow slideInRight">
+                    <h3>Knowledge & Hardwork</h3>
+                    <p>if you happen to be who is interested in workout then here you can access various fitness and workouts .we give access to catalogue of various workouts to our users for free</p>
+                    <p>I'll be witing something about website and try to fill it upto 2 para graphs</p>
+                </div>
+                <div class="col-md-6 text-justify wow slideInLeft">
+                    <h3>Discipline & commitment</h3>
+                    <p>if you happen to be who is interested in workout then here you can access various fitness and workouts .we give access to catalogue of various workouts to our users for free</p>
+                    <p>I'll be witing something about website and try to fill it upto 2 para graphs</p>
+                </div>
+                <div class="col-md-6 wow slideOutUp">
+                    <div class="embed-responsive embed-responsive-16by9">
+                        <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/CY6QP4ofwx4" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!----services section---->
+    <section id="services">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4">
+                    <!--attach an anchor link here later-->
+                    <img src="~/icons/yoga.jpg" />
+                    <h4>yoga</h4>
+                    <p>if you happen to be who is interested in yoga then here you can access various postures and techinques.we give access to catalogue of various yoga to our users for free</p>
+                </div>
+                <div class="col-md-4">
+                    <!--attach an anchor link here later-->
+                    <img src="~/icons/exercises.jpg" />
+                    <h4>workout</h4>
+                    <p>if you happen to be who is interested in workout then here you can access various fitness and workouts .we give access to catalogue of various workouts to our users for free</p>
+                </div>
+                <div class="col-md-4">
+                    <!--attach an anchor link here later-->
+
+                    <img src="~/icons/diet.jpg" />
+                    <h4>workout</h4>
+                    <p>if you happen to be who is interested in workout then here you can access various fitness and workouts .we give access to catalogue of various workouts to our users for free</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="feature">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <img src="~/media/feature.png" class="img-fluid" />
+                </div>
+                <div class="col-md-6">
+                    <div class="feature-box">
+                        <div class="feature-left">
+                            <i class="fa fa-trophy"></i>
+                        </div>
+                        <div class="feature-right">
+                            <h4>Accurate & useful information</h4>
+                            <p>if you happen to be who is interested in workout then here you can access various fitness and workouts .we give access to catalogue of various workouts to our users for free</p>
+                        </div>
+                    </div>
+                    <div class="feature-box">
+                        <div class="feature-left">
+                            <i class="fa fa-heartbeat"></i>
+                        </div>
+                        <div class="feature-right">
+                            <h4>health discipline</h4>
+                            <p>if you happen to be who is interested in workout then here you can access various fitness and workouts .we give access to catalogue of various workouts to our users for free</p>
+                        </div>
+                    </div>
+                    <div class="feature-box">
+                        <div class="feature-left">
+                            <i class="fa fa-clock"></i>
+                        </div>
+                        <div class="feature-right">
+                            <h4>time efficient</h4>
+                            <p>if you happen to be who is interested in workout then here you can access various fitness and workouts .we give access to catalogue of various workouts to our users for free</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!---------testimonials---------->
+    <section id="testimonials">
+        <div class="container">
+            <h1 class="text-center">Meet Our Users</h1>
+            <p class="text-center">The reviews of various Users positive feedback</p>
+            <div class="row">
+                <div class="col-md-4">
+                    <p class="review">
+                        if you happen to be who is interested in workout then here you can access various fitness and workouts .we give access to catalogue of various workouts to our users for free<br />
+                        <i class="fab fa-twitter"></i> <span>@@username</span>
+                    </p>
+                    <img src="~/media/user1.jpg" />
+                </div>
+                <div class="col-md-4">
+                    <p class="review">
+                        if you happen to be who is interested in workout then here you can access various fitness and workouts .we give access to catalogue of various workouts to our users for free<br />
+                        <i class="fab fa-twitter"></i> <span>@@username</span>
+                    </p>
+                    <img src="~/media/user2.jpg" />
+                </div>
+                <div class="col-md-4">
+                    <p class="review">
+                        if you happen to be who is interested in workout then here you can access various fitness and workouts .we give access to catalogue of various workouts to our users for free<br />
+                        <i class="fab fa-twitter"></i> <span>@@username</span>
+                    </p>
+                    <img src="~/media/user3.jpg" />
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="~/js/smooth-scroll.js"></script>
+    <script>
+        var scroll = new SmoothScroll('a[href*="#"]');
+    </script>
+</body>

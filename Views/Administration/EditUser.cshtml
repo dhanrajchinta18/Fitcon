@@ -1,0 +1,81 @@
+﻿@model Fitcon.ViewModels.EditUserViewModel;
+
+@{
+    ViewBag.Title = "Edit User";
+}
+<style>
+    .btn {
+        background-color: #5c0060;
+        border: none;
+        color: #ded9e0;
+        width: 8pc;
+    }
+        .btn:hover {
+            border: none;
+            -webkit-transition: all 700ms ease;
+            background: linear-gradient(0deg, #5c006087, #e065e56e);
+            color: #5c0060;
+            text-decoration: none;
+        }
+</style>
+<h1 style="text-align:center;">Edit User</h1>
+
+<form method="post" class="col-md-6 offset-3">
+    <div class="card" style="margin-top: 1pc; color: #5c0060; background-color: #d6ccda; ">
+        <div class="card-body" style="padding : 1pc 3pc ;">
+        <div class="form-group row">
+        <label asp-for="Id" class="col-sm-2 col-form-label"></label>
+        <div class="col-sm-10">
+            <input asp-for="Id" disabled class="form-control">
+        </div>
+        </div>
+    <div class="form-group row">
+        <label asp-for="Email" class="col-sm-2 col-form-label"></label>
+        <div class="col-sm-10">
+            <input asp-for="Email" class="form-control">
+            <span asp-validation-for="Email" class="text-danger"></span>
+        </div>
+    </div>
+    <div class="form-group row">
+        <label asp-for="UserName" class="col-sm-2 col-form-label"></label>
+        <div class="col-sm-10">
+            <input asp-for="UserName" class="form-control">
+            <span asp-validation-for="UserName" class="text-danger"></span>
+        </div>
+    </div>
+    </div>
+        <div class="card-footer">
+            <div asp-validation-summary="All" class="text-danger"></div>
+
+            <div class="form-group row" style="display: flex; justify-content: space-around;">
+                <div>
+                    <button type="submit" class="btn btn-primary">Update</button>
+                    <a asp-action="ListUsers" class="btn btn-primary">Cancel</a>
+                </div>
+            </div>
+        </div>
+     </div>
+    <div class="card" style="margin-top: 1pc; color: #5c0060; background-color: #d6ccda; ">
+        <div class="card-header">
+            <h3>User Roles</h3>
+        </div>
+        <div class="card-body">
+            @if (Model.Roles.Any())
+            {
+                foreach (var role in Model.Roles)
+                {
+                    <h5 class="card-title">@role</h5>
+                }
+            }
+            else
+            {
+                <h5 class="card-title">None at the moment</h5>
+            }
+        </div>
+        <div class="card-footer" style="display: flex; justify-content: space-around;">
+            <a href="#" style="width:auto" class="btn btn-primary">
+                Manage Roles
+            </a>
+        </div>
+    </div>
+</form>

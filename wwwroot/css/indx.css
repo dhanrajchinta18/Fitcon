@@ -1,0 +1,707 @@
+﻿#workout {
+    padding-top: 20px;
+}
+
+    #workout .card {
+        align-items: stretch;
+        background-color: #b8b6b9;
+        border-radius: 1.25rem;
+        color: #a65271;
+        padding: 0px;
+        margin: 41px;
+        text-align: center;
+        font-size: xx-large;
+    }
+
+    #workout .card-header {
+        background-color: black;
+        border-radius: 20px;
+    }
+
+    #workout img {
+        border-radius: 10px;
+    }
+
+    #workout .btn {
+        box-shadow: none;
+        border: none;
+        border-bottom-right-radius: 1.25rem;
+        background-color: #b8b6b9;
+        float: right;
+    }
+
+    #workout .dropdown-toggle::after {
+        display: inline-block;
+        margin-left: 0.255em;
+        vertical-align: 0.255em;
+        content: "";
+        border-top: 0.3em solid #5c0060;
+        border-right: 0.3em solid transparent;
+        border-bottom: 0;
+        border-left: 0.3em solid transparent;
+    }
+
+/*---beginner section-----*/
+
+
+/*Intermediate section*/
+
+
+/*---expert section---*/
+
+
+/*----Squats section----*/
+#squats {
+}
+
+    #squats ul li {
+        font-size: large;
+        padding: 10px;
+    }
+
+        #squats ul li ::marker {
+            color: black;
+            font-size: 1.5px;
+        }
+
+    #squats .card {
+        background-color: #b8b6b9;
+        border-radius: 2rem;
+        color: black;
+        margin-bottom: 3pc;
+        margin-top: 60px;
+    }
+
+    #squats .card-header {
+        border-radius: 2rem;
+        /* border-bottom-right-radius: 2rem; */
+        /* border-bottom-left-radius: 2rem; */
+        background-color: #5c0060;
+    }
+
+    #squats img {
+        border-radius: 2rem;
+        height: 26pc;
+    }
+   
+    /*----armswings section----*/
+#Armswing{
+
+          }
+
+#Armswing ul li {
+    font-size: large;
+    padding: 10px;
+}
+
+    #Armswings ul li ::marker {
+        color: black;
+        font-size: 1.5px;
+    }
+
+#Armswing .card {
+    background-color: #b8b6b9;
+    border-radius: 2rem;
+    color: black;
+    margin-bottom: 3pc;
+    margin-top: 60px;
+}
+
+#Armswing .card-header {
+    border-radius: 2rem;
+    /* border-bottom-right-radius: 2rem; */
+    /* border-bottom-left-radius: 2rem; */
+    background-color: #5c0060;
+}
+
+#Armswing img {
+    border-radius: 2rem;
+    height: 26pc;
+}
+
+/*----Mountain climber section----*/
+
+#MClimb {
+}
+
+    #MClimb ul li {
+        font-size: large;
+        padding: 10px;
+    }
+
+        #MClimb ul li ::marker {
+            color: black;
+            font-size: 1.5px;
+        }
+
+    #MClimb .card {
+        background-color: #b8b6b9;
+        border-radius: 2rem;
+        color: black;
+        margin-bottom: 3pc;
+        margin-top: 60px;
+    }
+
+    #MClimb .card-header {
+        border-radius: 2rem;
+        /* border-bottom-right-radius: 2rem; */
+        /* border-bottom-left-radius: 2rem; */
+        background-color: #5c0060;
+    }
+
+    #MClimb img {
+        border-radius: 2rem;
+        height: 52vh;
+    }
+    
+/*----Heel taps section----*/
+
+#Heeltap {
+}
+
+#Heeltap ul li {
+    font-size: large;
+    padding: 10px;
+}
+
+#Heeltap ul li ::marker {
+    color: black;
+    font-size: 1.5px;
+}
+
+#Heeltap .card {
+    background-color: #b8b6b9;
+    border-radius: 2rem;
+    color: black;
+    margin-bottom: 3pc;
+    margin-top: 60px;
+}
+
+#Heeltap .card-header {
+    border-radius: 2rem;
+    /* border-bottom-right-radius: 2rem; */
+    /* border-bottom-left-radius: 2rem; */
+    background-color: #5c0060;
+}
+
+    #Heeltap img {
+        border-radius: 2rem;
+        height: 53vh;
+    }
+
+/*---Hip Raise section---*/
+
+
+#HipRaise {
+}
+
+#HipRaise ul li {
+    font-size: large;
+    padding: 10px;
+}
+
+#HipRaise ul li ::marker {
+    color: black;
+    font-size: 1.5px;
+}
+
+#HipRaise .card {
+    background-color: #b8b6b9;
+    border-radius: 2rem;
+    color: black;
+    margin-bottom: 3pc;
+    margin-top: 60px;
+}
+
+#HipRaise .card-header {
+    border-radius: 2rem;
+    /* border-bottom-right-radius: 2rem; */
+    /* border-bottom-left-radius: 2rem; */
+    background-color: #5c0060;
+}
+
+    #HipRaise img {
+        border-radius: 2rem;
+        height: 57.5vh;
+    }
+
+/*----Jump section----*/
+
+#Jump {
+}
+
+    #Jump ul li {
+        font-size: large;
+        padding: 10px;
+    }
+
+        #Jump ul li ::marker {
+            color: black;
+            font-size: 1.5px;
+        }
+
+    #Jump .card {
+        background-color: #b8b6b9;
+        border-radius: 2rem;
+        color: black;
+        margin-bottom: 3pc;
+        margin-top: 60px;
+    }
+
+    #Jump .card-header {
+        border-radius: 2rem;
+        /* border-bottom-right-radius: 2rem; */
+        /* border-bottom-left-radius: 2rem; */
+        background-color: #5c0060;
+    }
+
+    #Jump img {
+        border-radius: 2rem;
+        height: 52.5vh;
+    }
+
+
+/*----crunches section----*/
+
+#Crunches {
+}
+
+#Crunches ul li {
+    font-size: large;
+    padding: 10px;
+}
+
+    #Crunches ul li ::marker {
+        color: black;
+        font-size: 1.5px;
+    }
+
+#Crunches .card {
+    background-color: #b8b6b9;
+    border-radius: 2rem;
+    color: black;
+    margin-bottom: 3pc;
+    margin-top: 60px;
+}
+
+#Crunches .card-header {
+    border-radius: 2rem;
+    /* border-bottom-right-radius: 2rem; */
+    /* border-bottom-left-radius: 2rem; */
+    background-color: #5c0060;
+}
+
+#Crunches img {
+    border-radius: 2rem;
+    height: 21.5pc;
+}
+
+
+/*---------------------------------DRY Section-----------------------------------*/
+
+
+#DRY {
+    margin-bottom: 5pc;
+    padding-top: 1pc;
+}
+
+    #DRY .card {
+        align-items: stretch;
+        background-color: #b8b6b9;
+        border-radius: 1.25rem;
+        font-family: cursive;
+        color: #a65271;
+        margin: 41px;
+        text-align: center;
+        font-size: xx-large;
+    }
+
+    #DRY .card-header {
+        background-color: #5c0060;
+        border-radius: 20px;
+    }
+
+    #DRY .row {
+        justify-content:space-evenly;
+    }
+    #DRY img {
+        border-radius: 10px;
+    }
+
+#DRY .btn {
+    box-shadow: none;
+    border: none;
+    border-bottom-right-radius: 1.25rem;
+    background-color: #b8b6b9;
+    float: right;
+}
+
+#DRY .dropdown-toggle::after {
+    display: inline-block;
+    margin-left: 0.255em;
+    vertical-align: 0.255em;
+    content: "";
+    border-top: 0.3em solid #5c0060;
+    border-right: 0.3em solid transparent;
+    border-bottom: 0;
+    border-left: 0.3em solid transparent;
+}
+
+
+/*Yoga poses*/
+
+#Stretch {
+    margin-bottom: -14pc;
+}
+
+    #Stretch ul li {
+        font-size: large;
+        padding: 10px;
+    }
+
+        #Stretch ul li ::marker {
+            color: black;
+            font-size: 1.5px;
+        }
+
+    #Stretch .card {
+        background-color: #b8b6b9;
+        border-radius: 2rem;
+        color: black;
+        margin-bottom: 270px;
+        margin-top: 60px;
+    }
+
+    #Stretch .card-header {
+        border-radius: 2rem;
+        /* border-bottom-right-radius: 2rem; */
+        /* border-bottom-left-radius: 2rem; */
+        background-color: #5c0060;
+    }
+
+    #Stretch img {
+        border-radius: 2rem;
+        height: 26pc;
+    }
+
+
+    /*---*/
+#Supwine {
+    margin-bottom: -14pc;
+}
+
+    #Supwine ul li {
+        font-size: large;
+        padding: 10px;
+    }
+
+        #Supwine ul li ::marker {
+            color: black;
+            font-size: 1.5px;
+        }
+
+    #Supwine .card {
+        background-color: #b8b6b9;
+        border-radius: 2rem;
+        color: black;
+        margin-bottom: 270px;
+        margin-top: 60px;
+    }
+
+    #Supwine .card-header {
+        border-radius: 2rem;
+        /* border-bottom-right-radius: 2rem; */
+        /* border-bottom-left-radius: 2rem; */
+        background-color: #5c0060;
+    }
+
+    #Supwine img {
+        border-radius: 2rem;
+        height: 20.5pc;
+    }
+
+
+    /*-----*/
+
+#CPose {
+    margin-bottom: -14pc;
+}
+
+#CPose ul li {
+    font-size: large;
+    padding: 10px;
+}
+
+    #CPose ul li ::marker {
+        color: black;
+        font-size: 1.5px;
+    }
+
+#CPose .card {
+    background-color: #b8b6b9;
+    border-radius: 2rem;
+    color: black;
+    margin-bottom: 270px;
+    margin-top: 60px;
+}
+
+#CPose .card-header {
+    border-radius: 2rem;
+    /* border-bottom-right-radius: 2rem; */
+    /* border-bottom-left-radius: 2rem; */
+    background-color: #5c0060;
+}
+
+    #CPose img {
+        border-radius: 2rem;
+        height: 23pc;
+    }
+
+
+/*-------*/
+
+#Yoga1 {
+    margin-bottom: -14pc;
+}
+
+#Yoga1 ul li {
+    font-size: large;
+    padding: 10px;
+}
+
+    #Yoga1 ul li ::marker {
+        color: black;
+        font-size: 1.5px;
+    }
+
+    #Yoga1 .card {
+        background-color: #b8b6b9;
+        border-radius: 2rem;
+        color: black;
+        margin-bottom: 270px;
+        margin-top: 60px;
+    }
+
+#Yoga1 .card-header {
+    border-radius: 2rem;
+    /* border-bottom-right-radius: 2rem; */
+    /* border-bottom-left-radius: 2rem; */
+    background-color: #5c0060;
+}
+
+    #Yoga1 img {
+        border-radius: 2rem;
+        height: 48pc;
+    }
+
+
+    /*----Recipe section---*/
+#Recipe{
+
+}
+
+#Recipe .container {
+    margin-bottom: 5pc;
+    margin-top: 5pc;
+}
+
+
+#Recipe .row{
+    justify-content:space-evenly;
+}
+
+
+    #Recipe .card {
+        color: #ded9e0;
+        background-color: #5c0060;
+        border-radius: 5.25rem;
+        height: 51vh;
+        margin: 25px;
+        align-items: center;
+        padding: 11px;
+    }
+
+#Recipe img{
+    border-radius:5.25rem;
+    height: 41vh;
+}
+
+
+/*----Banana section----*/
+
+#banana{
+
+}
+
+#banana .card{
+    background-color: #5c0060;
+    color: #ded9e0;
+    margin: -0.5px;
+    border: none;
+    border-top-right-radius: 3.25rem;
+    border-bottom-right-radius: 3.25rem;
+    margin-left: 7px;
+}
+
+#banana video{
+    border-radius: 3.25rem;
+}
+
+#banana ul li{
+    font-size: large;
+    margin-left: 14px;
+    line-height: 3;
+}
+#banana ul li ::marker {
+    color: black;
+    font-size: 1.5px;
+}
+
+#banana h4{
+    text-align: center;
+    margin: 16px 0pc;
+    font-size: 2.25rem;
+}
+
+    #banana .card-header {
+        border-bottom: none;
+    }
+
+#banana .row{
+    width:94.5pc;
+    margin-bottom: -1pc;
+}
+
+/*---Goulash---*/
+#Goulash {
+}
+
+    #Goulash .card {
+        background-color: #5c0060;
+        color: #ded9e0;
+        margin: -0.5px;
+        border: none;
+        border-top-right-radius: 3.25rem;
+        border-bottom-right-radius: 3.25rem;
+        margin-left: 7px;
+    }
+
+    #Goulash .card-header{
+        border-bottom:none;
+    }
+
+    #Goulash video {
+        border-radius: 3.25rem;
+    }
+
+    #Goulash ul li {
+        font-size: large;
+        margin-left: 14px;
+        line-height: 3;
+    }
+
+#Goulash ul li ::marker {
+    color: black;
+    font-size: 1.5px;
+}
+
+    #Goulash h4 {
+        text-align: center;
+        margin: 16px 0pc;
+        font-size: 2.25rem;
+    }
+
+    #Goulash .row {
+        width: 94.5pc;
+        margin-bottom: -1pc;
+    }
+
+    /*----cabbage----*/
+#cabbage {
+}
+
+    #cabbage .card {
+        background-color: #5c0060;
+        color: #ded9e0;
+        margin: -0.5px;
+        border: none;
+        border-top-right-radius: 3.25rem;
+        border-bottom-right-radius: 3.25rem;
+        margin-left: 7px;
+    }
+
+    #cabbage .card-header {
+        border-bottom: none;
+    }
+
+    #cabbage img {
+        border-radius: 3.25rem;
+    }
+
+    #cabbage ul li {
+        font-size: large;
+        margin-left: 14px;
+        line-height: 3;
+    }
+
+        #cabbage ul li ::marker {
+            color: black;
+            font-size: 1.5px;
+        }
+
+#cabbage h4 {
+    text-align: center;
+    margin: 16px 0pc;
+    font-size: 2.25rem;
+}
+
+    #cabbage .row {
+        width: 94.5pc;
+        margin-bottom: -1pc;
+    }
+    /*----vegetable----*/
+#Vegetable {
+}
+
+    #Vegetable .card {
+        background-color: #5c0060;
+        color: #ded9e0;
+        margin: -0.5px;
+        border: none;
+        border-top-right-radius: 3.25rem;
+        border-bottom-right-radius: 3.25rem;
+        margin-left: 7px;
+    }
+
+    #Vegetable img {
+        border-radius: 3.25rem;
+    }
+
+
+    #Vegetable .card-header {
+        border-bottom: none;
+    }
+
+    #Vegetable ul li {
+        font-size: large;
+        margin-left: 14px;
+        line-height: 3;
+    }
+
+        #Vegetable ul li ::marker {
+            color: black;
+            font-size: 1.5px;
+        }
+
+    #Vegetable h4 {
+        text-align: center;
+        margin: 16px 0pc;
+        font-size: 2.25rem;
+    }
+
+    #Vegetable .row {
+        width: 94.5pc;
+        margin-bottom: -1pc;
+    }
+
+

@@ -1,0 +1,74 @@
+﻿@model IEnumerable<IdentityRole>
+
+@{
+    ViewBag.Title = "All Roles";
+}
+<style>
+
+    .btn {
+        margin:4px;
+        background-color: #5c0060;
+        border: none;
+        color: #ded9e0;
+        width: 8pc;
+    }
+
+        .btn:hover {
+            border: none;
+            -webkit-transition: all 700ms ease;
+            background: linear-gradient(0deg, #5c006087, #e065e56e);
+            color: #5c0060;
+            text-decoration: none;
+        }
+
+    .card {
+        padding: 0px;
+        background-color: #dad1de;
+        margin-bottom: 3pc;
+        box-shadow: 0px 0px 32px -11px #2c162d;
+        color: #5c0060;
+    }
+
+    .card-footer {
+        display: flex;
+        justify-content: center;
+    }
+</style>
+
+<h1 style=" color: #5c0060; text-align: center;">All Roles</h1>
+
+<a class="btn btn-primary mb-3" style="width:auto;" asp-action="CreateRole" asp-controller="Administration">Add New Role</a>
+
+    @if (Model.Any())
+    {
+        foreach (var role in Model)
+        {
+            <div class="card col-md-5 offset-4">
+                <div class="card-header">
+                    <strong>Role Id : @role.Id</strong>
+                </div>
+                <div class="card-body">
+                    <h5 class="card-title">@role.Name</h5>
+                </div>
+                <div class="card-footer">
+                    <a class="btn btn-primary" asp-action="EditRole" asp-controller="Administration" asp-route-id="@role.Id">Edit</a>
+                </div>
+            </div>
+        }
+    }
+    else
+    {
+        <div class="card">
+            <div class="card-header">
+                No Roles Created
+            </div>
+            <div class="card-body">
+                <h5 class="card-title">
+                    Use The Button Below To Create A Role
+                </h5>
+                <a class="btn btn-primary" style="width:auto;" asp-controller="Administration" asp-action="CreateRole">
+                    Create Role
+                </a>
+            </div>
+        </div>
+    }

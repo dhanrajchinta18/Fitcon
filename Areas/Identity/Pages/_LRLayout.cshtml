@@ -1,0 +1,71 @@
+﻿@{
+    Layout = "/Views/Shared/_Layout.cshtml";
+
+}
+
+<style>
+    
+    .nav-tabs .nav-item {
+        text-align: center;
+        margin-bottom: 1px;
+        width: 41%;
+    }
+
+    .nav-tabs .nav-link {
+        background: #7c007c;
+        color: #ded9e0;
+    }
+        .nav-tabs .nav-link:hover {
+            background: #ded9e0;
+            -webkit-transition: all 1000ms ease;
+            border-radius: 3.25rem;
+            color: purple;
+        }
+        
+
+</style>
+<body>
+    <div style="margin-left: 2pc; text-align: center; margin-top: 5pc;">
+        <img src="~/icons/logo2.png"  style=" height: 5pc;"/>
+    </div>
+    <div class="row" style="margin-top: 2pc;">
+        <div class="col-md-4 offset-md-4">
+            <div class="card login-logout-tabs" style="width: 72vh; background-color: #5c0060; border-radius: 4.25rem; border: 5px mediumorchid solid;">
+                <div class="card-header" style="border-top-left-radius: 3.25rem; border-top-right-radius: 3.25rem;">
+                    <ul class="nav nav-tabs card-header-tabs" style="justify-content: space-evenly; ">
+                        <li class="nav-item">
+                            <a class="nav-link" href="/Identity/Account/Login" aria-current="page">Sign In</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href='/Identity/Account/Register' aria-current="page">Sign Up</a>
+                        </li>
+                    </ul>
+
+                </div>
+                <div class="card-content">
+                    <div class="row" style="justify-content:space-around;">
+                        <div class="col-md-10 offset-md-1" style=" justify-content: space-around; margin-bottom: 27px;">
+                            @RenderBody()
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    @section Scripts{
+        @RenderSection("Scripts", required: false)
+
+    }
+    <script>
+        $(function () {
+            var current = location.pathname;
+            $('.nav-tabs li a').each(function () {
+                var $this = $(this);
+                if (current.indexOf($this.attr('href')) !== -1) {
+                    $this.addClass('active');
+                }
+            })
+        })
+    </script>
+
+</body>

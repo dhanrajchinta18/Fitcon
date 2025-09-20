@@ -1,0 +1,136 @@
+﻿@using Microsoft.AspNetCore.Identity
+@using Fitcon.Areas.Identity.Data
+
+@inject SignInManager<ApplicationUser> SignInManager
+@inject UserManager<ApplicationUser> UserManager
+
+@if (SignInManager.IsSignedIn(User))
+
+{
+    <style>
+        .dropdown-item:hover {
+            background-color: #bbb8bd;
+        }
+    </style>
+    <section id="header">
+        <nav class="navbar navbar-expand-lg navbar-light">
+
+            <a class="navbar-brand" asp-area="" asp-controller="Home" asp-action="Index">
+
+                <img src="~/icons/logo.jpg" />
+            </a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav" style=" float: right; color: #fff !important;">
+                    @if (SignInManager.IsSignedIn(User) && User.IsInRole("Admin"))
+                    {
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownMenuLink"
+                               data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                Manage
+                            </a>
+                            <div class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink" style="background-color: #ded9e0;">
+                                <a class="dropdown-item" asp-controller="Administration"
+                                   asp-action="ListUsers" style="margin:0;">Users</a>
+                                <a class="dropdown-item" asp-controller="Administration"
+                                   asp-action="ListRoles" style=" margin:0;">Roles</a>
+                            </div>
+                        </li>
+                    }
+                    <li class="nav-item">
+                        <a asp-area="" asp-controller="Home" asp-action="Workout">Workout</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a asp-area="" asp-controller="Home" asp-action="Diets">Diets recipe & Yoga</a>
+                    </li>
+
+                   
+                    <li class="nav-item">
+                        <form id="logoutForm" class="form-inline" asp-area="Identity" asp-page="/Account/Logout" asp-route-returnUrl="@Url.Action("Index", "Home", new { area = "" })" style="justify-content:flex-end;">
+                            <button id="logout" type="submit" class="nav-link btn btn-link text-light">Logout</button>
+                        </form>
+                    </li>
+                </ul>
+</div>
+        </nav>
+        </section>
+            <!--<button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">-->
+                <!--<span class="navbar-toggler-icon"></span>-->
+                <!--<i class="fa fa-bars"></i>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav" style=" float: right; color: #fff !important;">
+                    @if (SignInManager.IsSignedIn(User) && User.IsInRole("Admin"))
+                    {
+                    <li class="nav-item">
+                        <a asp-area="" asp-controller="Administration" asp-action="ListRoles">Manage Roles</a>
+                    </li>
+                    <li class="nav-item">
+                        <a asp-area="" asp-controller="Administration" asp-action="CreateRole">New Role</a>
+                    </li>
+                    }
+                    <li class="nav-item">
+                        <a asp-area="" asp-controller="Home" asp-action="Workout">Workout</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a asp-area="" asp-controller="Home" asp-action="Diets">Diets recipe & Yoga</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <form id="logoutForm" class="form-inline" asp-area="Identity" asp-page="/Account/Logout" asp-route-returnUrl="@Url.Action("Index", "Home", new { area = "" })" style="justify-content:flex-end;">
+                            <button id="logout" type="submit" class="nav-link btn btn-link text-light">Logout</button>
+                        </form>
+                    </li>-->
+                    <!--<li class="nav-item">
+        <a class="nav-tabs text-dark" style=" float: right; color: white !important;" asp-area="" asp-controller="Home" asp-action="Privacy">Privacy</a>
+    </li>
+    <li class="nav-item">
+        <a class="nav-link text-light" asp-area="" asp-controller="Home" asp-action="Privacy">Privacy</a>
+    </li>
+    <li class="nav-item">
+        <a class="nav-link text-light" asp-area="" asp-controller="Home" asp-action="DFpage">Dfpage</a>
+    </li>
+    <li class="nav-item">
+        <a class="nav-link" style=" float: right; color: white !important;" href="D:\dhanraj\project\Fitcon\Fitcon\Views\Home\Privacy.cshtml">Features</a>
+    </li>
+    <li class="nav-item">
+        <a class="nav-link text-dark" asp-area="" asp-controller="Home" asp-action="Privacy">Privacy</a>
+    </li>-->
+                
+         
+
+    <section id="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-3">
+                    <img src="~/icons/logo2.png" style=" height: 4pc; margin-top: 2pc;" />
+                </div>
+                    <div class="col-md-3">
+                        <h1>Features</h1>
+                        <p>Accurate & useful information</p>
+                        <p>health discipline</p>
+                        <p>time efficient</p>
+                    </div>
+                    <div class="col-md-3">
+                        <h1>Contact us</h1>
+                        <p><i class="fas fa-phone"></i> +91 1234567890</p>
+                        <p><i class="fas fa-envelope"></i> xyz@@gmail.com</p>
+                    </div>
+
+
+                    <div class="col-md-3">
+                        <h1>Follow us</h1>
+                        <p><i class="fab fa-linkedin"></i> </p>
+                        <p><i class="fab fa-youtube"></i></p>
+                        <p><i class="fab fa-facebook-square"></i></p>
+                        <p><i class="fab fa-twitter"></i></p>
+                    </div>
+                </div>
+        </div>
+    </section>
+
+        }

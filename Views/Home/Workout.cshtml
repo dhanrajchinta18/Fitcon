@@ -1,0 +1,62 @@
+﻿@{
+    ViewData["Title"] = "Workout";
+}
+
+<body>
+    <section id="workout">
+        <div class="container col-md-10">
+            <h1 style="text-align: center; color: #a65271;">Workout</h1>
+            <div class="row">
+                <div class="card" style="justify-content: space-around;">
+                    <div class="card-header">
+                        <img src="~/media/body1.jpg" />
+                    </div>
+                    <div class="card-content" style="font-size: smaller;">
+
+                        Beginner
+                        <button type="button" class="btn btn-lg btn-secondary dropdown-toggle dropdown-toggle-split" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                            <span class="sr-only">Toggle Dropdown</span>
+                        </button>
+                        <div class="dropdown-menu" style="background-color: rgb(211, 201, 214);">
+                            <a class="dropdown-item" asp-controller="Link" asp-action="Squats">Squats</a>
+                            <a class="dropdown-item" asp-controller="Link" asp-action="Armswing">Armswings</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="card" style="justify-content: space-between;;">
+                    <div class="card-header">
+                        
+                            <img src="~/media/body2.jpg" />
+                        
+                    </div>
+                    <div class="card-content" style=" line-height: 29px; font-size: 1.8pc;">
+                        Intermediate
+                        <button type="button" class="btn btn-lg btn-secondary dropdown-toggle dropdown-toggle-split" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                            <span class="sr-only">Toggle Dropdown</span>
+                        </button>
+                        <div class="dropdown-menu" style="background-color: rgb(211, 201, 214);">
+                            <a class="dropdown-item" asp-controller="Link" asp-action="HeelTap">Heel Tap</a>
+                            <a class="dropdown-item" asp-controller="Link" asp-action="MountainClimber">Mountain Climber</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="card" style="justify-content: space-between;">
+                    <div class="card-header">
+                        <img src="~/media/body3.jpg" />
+                    </div>
+                    <div class="card-content" style="line-height: 36px; font-size: 1.8pc;">
+                        Expert
+                        <button type="button" class="btn btn-lg btn-secondary dropdown-toggle dropdown-toggle-split" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                            <span class="sr-only">Toggle Dropdown</span>
+                        </button>
+                        <div class="dropdown-menu" style="background-color: rgb(211, 201, 214);">
+                            <a class="dropdown-item" asp-controller="Link" asp-action="Jump">Jump</a>
+                            <a class="dropdown-item" asp-controller="Link" asp-action="HipRaise">Hip Raise</a>
+                            <a class="dropdown-item" asp-controller="Link" asp-action="OliqueCrunches">Oblique crunches</a>
+                        </div>
+                    </div>
+                </div>
+            </div>  
+        </div>
+    </section>
+</body>
